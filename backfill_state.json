@@ -1,11 +1,11 @@
 {
   "mode": "cumulative",
-  "exposed_historical": 3703,
-  "last_growth": "2026-12-17T22:24:24.523008+00:00",
+  "exposed_historical": 3705,
+  "last_growth": "2026-12-18T22:21:18.238296+00:00",
   "recent_keep": 90,
   "backfill_batch": 250,
   "backfill_hold_hours": 6,
-  "historical_total": 3703,
-  "total_exposed": 3793,
+  "historical_total": 3705,
+  "total_exposed": 3795,
   "complete": true
 }
